@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cakes_n_Candle | Defying Gravity, Defining Taste</title>
+    <meta name="description" content="A high-end e-commerce experience for bespoke cakes and gift hampers.">
+    <!-- Google Fonts: Playfair Display for headings, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Cakes_n_Candle</a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#shop">Shop</a>
+                <a href="#instagram">Social</a>
+                <button class="cart-btn" id="cartBtn">Cart (0)</button>
+                <img src="assets/logo.png" alt="Profile" class="nav-profile-img">
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="app">
+        
+        <!-- Hero Section with Parallax -->
+        <section class="hero" id="home">
+            <div class="hero-parallax-bg" style="background-image: url('assets/hero_floating_cake.png');"></div>
+            <div class="container hero-content">
+                <div class="hero-text-box">
+                    <h1 class="hero-title">Baked With Love, <br>Defining Taste.</h1>
+                    <p class="hero-subtitle">Bespoke cakes and luxury hampers, crafted to perfection.</p>
+                    <button class="cta-btn hero-cta" onclick="document.getElementById('shop').scrollIntoView({behavior: 'smooth'})">Order Best Quality Cakes</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about" id="about">
+            <div class="container about-container">
+                <div class="about-text">
+                    <h2 class="section-title">Our Sweet Journey</h2>
+                    <p><strong>Cakes_n_Candle</strong> was founded on a simple philosophy: dessert should be a transcendent experience. Our master cake artists craft each creation with premium ingredients sourced from the finest purveyors.</p>
+                    <p>Whether it's our signature custom cakes or our meticulously curated gift hampers, we invite you to taste the extraordinary. Baked with love, just for you.</p>
+                </div>
+                <!-- Optional decorative element -->
+                <div class="about-decoration">
+                    <div class="floating-circle"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Shop Section -->
+        <section class="shop" id="shop">
+            <div class="container">
+                <h2 class="section-title">Bespoke Collection</h2>
+                <div class="shop-grid">
+                    
+                    <!-- Item 1 -->
+                    <div class="shop-card">
+                        <div class="card-img-wrapper">
+                            <img src="assets/cloud_nine_sponge.png" alt="The Cloud Nine Sponge">
+                        </div>
+                        <div class="card-info">
+                            <h3>The Cloud Nine Sponge</h3>
+                            <p class="description">Extremely light and airy texture with bean cream.</p>
+                            <div class="price-row">
+                                <span class="price">Starting at $70</span>
+                                <button class="add-to-cart-btn" data-name="The Cloud Nine Sponge" data-price="70">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="shop-card">
+                        <div class="card-img-wrapper">
+                            <img src="assets/midnight_truffle.png" alt="Midnight Truffle">
+                        </div>
+                        <div class="card-info">
+                            <h3>Midnight Truffle</h3>
+                            <p class="description">24k Gold leaf with decadent dark ganache.</p>
+                            <div class="price-row">
+                                <span class="price">Starting at $85</span>
+                                <button class="add-to-cart-btn" data-name="Midnight Truffle" data-price="85">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="shop-card">
+                        <div class="card-img-wrapper">
+                            <img src="assets/antigravity_velvet.png" alt="Antigravity Velvet">
+                        </div>
+                        <div class="card-info">
+                            <h3>Antigravity Velvet</h3>
+                            <p class="description">Beautiful artisan velvet with seemingly floating layers.</p>
+                            <div class="price-row">
+                                <span class="price">Starting at $90</span>
+                                <button class="add-to-cart-btn" data-name="Antigravity Velvet" data-price="90">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="shop-card">
+                        <div class="card-img-wrapper">
+                            <img src="assets/ethereal_hamper.png" alt="Ethereal Hamper">
+                        </div>
+                        <div class="card-info">
+                            <h3>Ethereal Hamper</h3>
+                            <p class="description">2 Artisan Cakes + 3 Hand-poured candles.</p>
+                            <div class="price-row">
+                                <span class="price">Starting at $150</span>
+                                <button class="add-to-cart-btn" data-name="Ethereal Hamper" data-price="150">Add +</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Feed Section -->
+        <section class="instagram" id="instagram">
+            <div class="container text-center">
+                <h2 class="section-title">Follow Us</h2>
+                <div class="insta-profile" style="margin-bottom: 2rem;">
+                    <a href="https://www.instagram.com/cakes_n_candle?igsh=MXJweGRpM3d2Mm5kYQ==" target="_blank">
+                        <img src="assets/logo.png" alt="cakes_n_candle profile" style="width: 80px; height: 80px; border-radius: 50%; border: 2px solid var(--color-accent-primary); margin-bottom: 1rem; object-fit: contain; background: white;">
+                    </a>
+                    <p class="insta-handle" style="margin-bottom: 0.5rem;"><a href="https://www.instagram.com/cakes_n_candle?igsh=MXJweGRpM3d2Mm5kYQ==" target="_blank">@cakes_n_candle</a></p>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem; max-width: 400px; margin: 0 auto; line-height: 1.6; font-family: var(--font-body);"><strong>cake artist</strong><br>We serve u the best quality..<br>Customised cakes,cupcakes,donuts.......<br><span style="color: var(--color-accent-primary);">Abu Dhabi, United Arab Emirates</span></p>
+                </div>
+                <div class="insta-grid">
+                    <div class="insta-placeholder" style="background-image: url('assets/antigravity_velvet.png')"></div>
+                    <div class="insta-placeholder" style="background-image: url('assets/midnight_truffle.png')"></div>
+                    <div class="insta-placeholder" style="background-image: url('assets/cloud_nine_sponge.png')"></div>
+                    <div class="insta-placeholder" style="background-image: url('assets/ethereal_hamper.png')"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h3>Cakes_n_Candle</h3>
+                <p>Abu Dhabi, UAE</p>
+                <p style="margin-top: 0.5rem;"><a href="tel:+918111939960">📞 +91 8111939960</a></p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">Our Story</a>
+                <a href="#shop">Menu</a>
+                <a href="https://www.instagram.com/cakes_n_candle?igsh=MXJweGRpM3d2Mm5kYQ==" target="_blank">Instagram</a>
+            </div>
+            <div class="footer-policy">
+                <p class="delivery-note">"Our treats travel light. Delivery fees are adjusted based on your location to ensure your cake arrives in perfect condition."</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cakes_n_Candle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Checkout Modal Toolkit Structure -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            <h2>Your Cart</h2>
+            <div class="cart-items" id="cartItems">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-summary">
+                <p>Subtotal: <span id="cartSubtotal">$0</span></p>
+                <p class="delivery-calc-note">Delivery calculated at checkout based on distance.</p>
+                <button class="cta-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
